@@ -1,12 +1,12 @@
-# Liquid Inference for Hermes Agent
+# Architect Inference for Hermes Agent
 
-Adds [Liquid Inference](https://inference.ai.exchange) to
+Adds [Architect Inference](https://inference.ai.exchange) to
 [Hermes Agent](https://github.com/NousResearch/hermes-agent) as a model provider.
 
 ## Requirements
 
 - Hermes Agent 0.21.6 or later.
-- A Liquid Inference buyer key with the `spend` scope.
+- An Architect Inference buyer key with the `spend` scope.
 
 ## Install
 
