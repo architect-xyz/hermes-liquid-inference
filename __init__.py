@@ -24,8 +24,8 @@ register_provider(
     LiquidProfile(
         name="liquid",
         aliases=("liquid-inference",),
-        display_name="Liquid Inference",
-        description="Liquid Inference: an auction exchange for LLM inference",
+        display_name="Architect Inference",
+        description="Architect Inference: an auction exchange for LLM inference",
         signup_url="https://inference.ai.exchange",
         env_vars=("LIQUID_API_KEY", "LIQUID_BASE_URL"),
         base_url="https://router.inference.ai.exchange/v1",
